@@ -11,8 +11,12 @@ permissions:
 
 jobs:
   ci:
-    uses: LGD-AI/lgd-ci/.github/workflows/lgd-reusable-ci.yml@1d53939f8a0bdcb65086a6184d1bdb833dc3ffab
+    uses: LGD-AI/lgd-ci/.github/workflows/lgd-reusable-ci.yml@a4ec72a95b8889f2270829a2923831bfe8286994
     with:
       python-version: "3.11"
       run-tests: false
       require-skill-md: false
+      # both lockfile guards on: verify regenerates the lock, refs catches the
+      # floating-major drift that silently startup_fail-ed this repo's workflows
+      verify-lockfile: true
+      verify-lockfile-refs: true
