@@ -4,7 +4,7 @@
   "note": "门户副本哈希台账；scripts/check_portal_sync.py 校验一致性（CI 门禁）",
   "files": {
     ".devcontainer/devcontainer.json": "0763a5ea3fc026107a43a30e86c3fba906d84989614ce414febf7a7b8fb7224b",
-    ".github/workflows/harness.yml": "f81d965cce67532b2e612a7afe936cd01db8e31ef196b14babae21cc2a8acf86",
+    ".github/workflows/harness.yml": "136e95b6926d246907691cec7b5041b1b6cbd51ab80485a3d2104f73dd1966d2",
     ".well-known/agent-card.json": "9d95bd564ef394d902530f0705b6a46c900dfba9cfe2a82b0165290f4c2b9af1",
     ".well-known/agent.json": "9d95bd564ef394d902530f0705b6a46c900dfba9cfe2a82b0165290f4c2b9af1",
     "AGENTS.md": "b50095f55b406904bc88939595ad0916a0d203c4e8ceff9df923c7756e490d42",
